@@ -1,0 +1,189 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap');
+
+/* ── Base ──────────────────────────────────────────────────────────────────── */
+html,
+body,
+[class*="css"] {
+    font-family: 'Inter', sans-serif;
+}
+
+.stApp {
+    background: #0a0a12;
+    color: #e8e4dc;
+}
+
+/* ── Sidebar ───────────────────────────────────────────────────────────────── */
+section[data-testid="stSidebar"] {
+    background: #12121e;
+    border-right: 1px solid #1e1e30;
+}
+
+/* ── Hero ──────────────────────────────────────────────────────────────────── */
+.hero-title {
+    font-family: 'Inter', sans-serif;
+    font-size: 3.2rem;
+    font-weight: 700;
+    letter-spacing: -2px;
+    line-height: 1.05;
+    background: linear-gradient(135deg, #7c3aed 0%, #a855f7 50%, #ec4899 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 0.2rem;
+}
+
+.hero-sub {
+    font-size: 1.0rem;
+    font-weight: 300;
+    color: #666;
+    letter-spacing: 0.04em;
+    margin-bottom: 2rem;
+}
+
+/* ── Stat cards ────────────────────────────────────────────────────────────── */
+.stat-card {
+    background: #12121e;
+    border: 1px solid #1e1e30;
+    border-radius: 12px;
+    padding: 1.2rem 1.5rem;
+    text-align: center;
+    transition: border-color 0.2s;
+}
+
+.stat-card:hover {
+    border-color: #7c3aed;
+}
+
+.stat-label {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: #555;
+    margin-bottom: 0.4rem;
+}
+
+.stat-value {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #a855f7;
+}
+
+.stat-value.positive {
+    color: #34d399;
+}
+
+.stat-value.negative {
+    color: #f87171;
+}
+
+.stat-value.neutral {
+    color: #94a3b8;
+}
+
+/* ── Section headers ───────────────────────────────────────────────────────── */
+.section-header {
+    font-family: 'Inter', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: #e8e4dc;
+    border-left: 3px solid #7c3aed;
+    padding-left: 0.8rem;
+    margin: 2rem 0 1rem 0;
+}
+
+/* ── Headline cards ────────────────────────────────────────────────────────── */
+.headline-card {
+    background: #12121e;
+    border: 1px solid #1e1e30;
+    border-radius: 10px;
+    padding: 0.9rem 1.2rem;
+    margin-bottom: 0.5rem;
+    transition: border-color 0.2s;
+}
+
+.headline-card:hover {
+    border-color: #7c3aed;
+}
+
+.headline-title {
+    font-size: 0.92rem;
+    font-weight: 500;
+    color: #e8e4dc;
+    margin-bottom: 0.3rem;
+}
+
+.headline-meta {
+    font-size: 0.75rem;
+    color: #555;
+    font-family: 'JetBrains Mono', monospace;
+}
+
+/* ── Sentiment badges ──────────────────────────────────────────────────────── */
+.badge {
+    display: inline-block;
+    border-radius: 20px;
+    padding: 0.15rem 0.6rem;
+    font-size: 0.72rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-left: 0.4rem;
+}
+
+.badge-positive {
+    background: rgba(52, 211, 153, 0.15);
+    color: #34d399;
+    border: 1px solid rgba(52, 211, 153, 0.3);
+}
+
+.badge-negative {
+    background: rgba(248, 113, 113, 0.15);
+    color: #f87171;
+    border: 1px solid rgba(248, 113, 113, 0.3);
+}
+
+.badge-neutral {
+    background: rgba(148, 163, 184, 0.15);
+    color: #94a3b8;
+    border: 1px solid rgba(148, 163, 184, 0.3);
+}
+
+/* ── Tabs ──────────────────────────────────────────────────────────────────── */
+.stTabs [data-baseweb="tab-list"] {
+    background: #12121e;
+    border-radius: 8px;
+    gap: 4px;
+    padding: 4px;
+}
+
+.stTabs [data-baseweb="tab"] {
+    border-radius: 6px;
+    color: #666;
+    font-size: 0.88rem;
+}
+
+.stTabs [aria-selected="true"] {
+    background: #7c3aed !important;
+    color: #fff !important;
+    font-weight: 600;
+}
+
+/* ── Divider ───────────────────────────────────────────────────────────────── */
+hr {
+    border-color: #1e1e30;
+}
+
+/* ── Scrollbar ─────────────────────────────────────────────────────────────── */
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: #12121e;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #1e1e30;
+    border-radius: 3px;
+}
